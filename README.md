@@ -15,4 +15,4 @@
 
 1. Запустите сервисы:
    ```bash
-   docker-compose up --build -d
+   docker-compose up --build -d  
